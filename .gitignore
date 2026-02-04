@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+*.pem
+*.key
+
+# Build artifacts
+dist/
+build/
+*.apk
+*.ipa
+
+# IDE and OS metadata
+.DS_Store
+.idea/
+.vscode/
